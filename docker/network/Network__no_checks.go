@@ -7,6 +7,10 @@ package network
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_Network) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_Network) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_Network) validateGetStringMapAttributeParameters(terraformAtt
 }
 
 func (n *jsiiProxy_Network) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_Network) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

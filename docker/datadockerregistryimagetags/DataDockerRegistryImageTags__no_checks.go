@@ -7,6 +7,10 @@ package datadockerregistryimagetags
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDockerRegistryImageTags) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDockerRegistryImageTags) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDockerRegistryImageTags) validateGetStringAttributeParame
 }
 
 func (d *jsiiProxy_DataDockerRegistryImageTags) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDockerRegistryImageTags) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

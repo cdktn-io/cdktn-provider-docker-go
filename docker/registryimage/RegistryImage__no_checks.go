@@ -7,6 +7,10 @@ package registryimage
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RegistryImage) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RegistryImage) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RegistryImage) validateGetStringMapAttributeParameters(terraf
 }
 
 func (r *jsiiProxy_RegistryImage) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RegistryImage) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

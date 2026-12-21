@@ -7,6 +7,10 @@ package datadockerimage
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDockerImage) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDockerImage) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDockerImage) validateGetStringAttributeParameters(terrafo
 }
 
 func (d *jsiiProxy_DataDockerImage) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDockerImage) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

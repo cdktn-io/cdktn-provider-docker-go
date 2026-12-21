@@ -7,6 +7,10 @@ package secret
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_Secret) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_Secret) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_Secret) validateGetStringMapAttributeParameters(terraformAttr
 }
 
 func (s *jsiiProxy_Secret) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_Secret) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

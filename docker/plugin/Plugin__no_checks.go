@@ -7,6 +7,10 @@ package plugin
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_Plugin) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_Plugin) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_Plugin) validateGetStringMapAttributeParameters(terraformAttr
 }
 
 func (p *jsiiProxy_Plugin) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_Plugin) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

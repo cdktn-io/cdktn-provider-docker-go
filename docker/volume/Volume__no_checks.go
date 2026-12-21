@@ -7,6 +7,10 @@ package volume
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_Volume) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_Volume) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_Volume) validateGetStringMapAttributeParameters(terraformAttr
 }
 
 func (v *jsiiProxy_Volume) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_Volume) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
